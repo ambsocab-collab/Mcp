@@ -217,21 +217,19 @@ class GitHubCopilotSetup extends BaseIdeSetup {
     // Available GitHub Copilot tools
     const tools = [
       'changes',
-      'codebase',
       'fetch',
-      'findTestFiles',
       'githubRepo',
       'problems',
       'usages',
-      'editFiles',
+      'edit/editFiles',
       'runCommands',
       'runTasks',
       'runTests',
       'search',
-      'searchResults',
-      'terminalLastCommand',
-      'terminalSelection',
+      'runCommands',
       'testFailure',
+      'todos',
+      'runSubagent',
     ];
 
     let chatmodeContent = `---
